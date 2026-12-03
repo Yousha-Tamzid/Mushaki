@@ -291,10 +291,10 @@ Only the **Web Edition** can be deployed to the cloud; the desktop edition needs
 
 ## 👤 Author
 
-**Mohammad Sharafat Alam Saki**
+**Yousa Tamzid Zishan**
 
-- 🌐 Portfolio: [sharafatalam.netlify.app](https://sharafatalam.netlify.app/)
-- 💻 GitHub: [@MuhammadSharafat](https://github.com/MuhammadSharafat)
+- 
+- 
 
 ---
 
