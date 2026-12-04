@@ -293,8 +293,7 @@ Only the **Web Edition** can be deployed to the cloud; the desktop edition needs
 
 **Yousa Tamzid Zishan**
 
-- 
-- 
+- Gmail= youshatamzid@gmail.com
 
 ---
 
